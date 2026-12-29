@@ -36,7 +36,7 @@ Return JSON with exactly these keys:
 
 MATERIAL:
 {source}"""
-    client = genai.Client(api_key=key)
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
     reply = client.models.generate_content(
         model=MODEL,
         contents=prompt,
