@@ -7,7 +7,7 @@ from google import genai
 from google.genai import types
 from pypdf import PdfReader
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MAX_CHARS = 40_000
 
 st.set_page_config(page_title="RecallForge", page_icon="🧠")
